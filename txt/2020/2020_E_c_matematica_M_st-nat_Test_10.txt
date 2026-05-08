@@ -1,0 +1,87 @@
+                                                     Ministerul Educaţiei și Cercetării
+                                                 Centrul Naţional de Evaluare şi Examinare
+                                           Examenul de bacalaureat naţional 2020
+                                                       Proba E. c)
+                                                  Matematică M_şt-nat
+                                                                                                                            Test 10
+Filiera teoretică, profilul real, specializarea ştiinţe ale naturii
+ Toate subiectele sunt obligatorii. Se acordă 10 puncte din oficiu.
+ Timpul de lucru efectiv este de 3 ore.
+SUBIECTUL I                                                                                                        (30 de puncte)
+
+ 5p 1. Determinați numărul real a , a  1 , pentru care numerele a  1 , 3 și a  7 sunt termeni consecutivi
+    ai unei progresii geometrice.
+ 5p 2. Determinați suma absciselor punctelor de intersecție a graficelor funcțiilor f :  ,
+         f  x   x 2  6 și g :           , g  x  x  3 .
+ 5p 3. Rezolvaţi în mulţimea numerelor reale ecuaţia 3x  2  3x  8  0 .
+ 5p 4. Calculaţi probabilitatea ca, alegând un număr n din mulțimea A  2,3,4,5,6,7,8,9 , acesta să
+
+        verifice inegalitatea Cn2  3Cn1 .
+ 5p 5. Determinați numerele reale m , m  2 , pentru care vectorii u  4i  m j și v   m  2  i  2 j sunt
+        coliniari.
+ 5p 6. Determinați perimetrul triunghiului ABC , știind că AB  5 , AC  4 și m  A  60 .
+
+SUBIECTUL al II-lea                                                                                                (30 de puncte)
+
+                                                               
+                                         m2  1 x  my  4 z  1
+                                        
+                                        
+    1. Se consideră sistemul de ecuații      x yz0            , unde m este număr real.
+                                         mx  3 y  z  1
+                                        
+ 5p a) Determinați numărul real m pentru care tripletul  1,0,1 este soluție a sistemului de ecuații.
+ 5p b) Determinați mulțimea valorilor reale ale lui m pentru care sistemul de ecuații admite soluție unică.
+ 5p c) Determinați numerele m \ 7,2 , pentru care sistemul de ecuații admite soluția  x0 , y0 , z0  , cu
+        x0 , y0 , z0  .
+        2. Pe mulţimea numerelor reale se definește legea de compoziție asociativă x y  x  y  11xy .
+                                   1      1
+                                              1
+                                                              
+ 5p a) Demonstrați că x y  11 x  11 y  11  11 , pentru orice numere reale x și y .
+
+ 5p b) Determinați numerele reale x , pentru care x x  8 .
+                                                        11
+
+ 5p c) Calculați partea întreagă a numărului a  1 
+                                                      1
+                                                     11
+                                                         1 2
+                                                            11                   1  113  1  114  .
+SUBIECTUL al III-lea                                                                                               (30 de puncte)
+
+        1. Se consideră funcţia f :  0,     , f  x  2 x x  x .
+                                                            3
+ 5p a) Arătaţi că f '  x   x  1 , x   0,   .
+
+ 5p b) Determinați ecuația tangentei la graficul funcţiei f în punctul A 1,  1  .
+                                                                                
+                                                                              3
+                                            
+ 5p c) Demonstrați că x 2 x  3  1 , pentru orice x   0,   .
+                                                                                                                           n
+        2. Pentru fiecare număr natural nenul n , se consideră funcţia f n :  1,                     , f n  x   nx .
+                                                                                                                        x 1
+ 5p a) Determinați primitiva G :  1,                       a funcției g :  1,                          
+                                                                                                 , g  x   x3  1 f3  x  , știind
+        că G  0   2020 .
+Probă scrisă la matematică M_şt-nat                                                                                           Test 10
+Filiera teoretică, profilul real, specializarea ştiinţe ale naturii
+                                                                Pagina 1 din 2
+                                                   Ministerul Educaţiei și Cercetării
+                                               Centrul Naţional de Evaluare şi Examinare
+                        1
+ 5p b) Calculați  f1  x  dx .
+                        0
+                                1
+ 5p c) Demonstrați că  f n  x  dx  1 , pentru orice număr natural nenul n .
+                                      n 1
+                                0
+
+
+
+
+Probă scrisă la matematică M_şt-nat                                                        Test 10
+Filiera teoretică, profilul real, specializarea ştiinţe ale naturii
+                                                                Pagina 2 din 2
+

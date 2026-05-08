@@ -1,0 +1,66 @@
+                                                    Ministerul Educaţiei Naționale
+                                               Centrul Naţional de Evaluare şi Examinare
+                                            Examenul de bacalaureat naţional 2017
+                                                        Proba E. c)
+                                                   Matematică M_şt-nat
+                                                                                                          Varianta 10
+Filiera teoretică, profilul real, specializarea ştiinţe ale naturii
+• Toate subiectele sunt obligatorii. Se acordă 10 puncte din oficiu.
+• Timpul de lucru efectiv este de 3 ore.
+SUBIECTUL I                                                                                     (30 de puncte)
+ 5p 1. Determinați primul termen al progresiei aritmetice ( an )n≥1 , știind că a3 = 10 și rația r = 3 .
+ 5p 2. Determinaţi numărul real m , știind că punctul A (1,3) aparține graficului funcției f : ℝ → ℝ ,
+         f ( x ) = x 2 − mx + 2m .
+                                                      1 1
+ 5p 3. Rezolvaţi în mulţimea numerelor reale ecuaţia 4 + = .
+                                                      x
+                                                      4 2
+ 5p 4. Determinaţi câte numere naturale pare, de două cifre distincte, au cifrele elemente ale mulțimii
+    {1, 2, 3, 4} .
+ 5p 5. În reperul cartezian xOy se consideră punctele A ( 4, 2 ) şi B ( 2, 4 ) . Determinaţi ecuația mediatoarei
+    segmentului AB .
+ 5p 6. Calculaţi lungimea razei cercului circumscris triunghiului dreptunghic ABC care are catetele AB = 8
+    și AC = 6 .
+SUBIECTUL al II-lea                                                                                  (30 de puncte)
+                                            1 2x + 5 
+        1. Se consideră matricea A ( x ) =            , unde x este număr real.
+                                           5    1 
+ 5p a) Arătați că det ( A ( −2 ) ) = −4 .
+ 5p b) Demonstrați că A ( x ) + A ( − x ) = A ( 2017 ) + A ( −2017 ) , pentru orice număr real x .
+                                                                p  6
+ 5p c) Determinați numerele reale p și q , pentru care A ( 0 )   =   .
+                                                                q  6
+    2. Pe mulţimea numerelor reale se definește legea de compoziție x y = xy + 6 x + 6 y + 30 .
+ 5p a) Arătați că x y = ( x + 6 )( y + 6 ) − 6 , pentru orice numere reale x și y .
+ 5p b) Arătați că e = −5 este elementul neutru al legii de compoziție „ ”.
+ 5p c) Determinați numărul real x pentru care x ( −2017 ) = 2017 ( −6 ) .
+SUBIECTUL al III-lea                                                                                 (30 de puncte)
+                                                                       2
+        1. Se consideră funcţia f : ( 0, +∞ ) → ℝ , f ( x ) =            + ln x .
+                                                                       x
+                                      x−2
+ 5p a) Arătați că f ' ( x ) =  , x ∈ ( 0, +∞ ) .
+                           x2
+ 5p b) Determinaţi ecuaţia tangentei la graficul funcţiei f în punctul de abscisă x = 1 , situat pe graficul
+    funcţiei f .
+                                2
+ 5p c) Demonstrați că             + ln x ≥ 1 + ln 2 , pentru orice x ∈ ( 0, +∞ ) .
+                                x
+                                                                        x2 + 2
+        2. Se consideră funcţia f : ( 0, +∞ ) → ℝ , f ( x ) =                  .
+                                                                         2x
+                         2
+                                            13
+ 5p a) Arătaţi că ∫ 2 x f ( x ) dx =           .
+                         1
+                                             3
+ 5p b) Determinați primitiva F a funcției f , pentru care F (1) = 1 .
+                                  n
+ 5p c) Demonstrați că 2 ∫ ( f ( x ) + x f ' ( x ) ) dx = n − 1 , pentru orice număr natural n , n ≥ 2 .
+                                                          2
+
+                                  1
+Probă scrisă la matematică M_şt-nat                                                                         Varianta 10
+Filiera teoretică, profilul real, specializarea ştiinţe ale naturii
+                                                                Pagina 1 din 1
+

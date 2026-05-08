@@ -1,0 +1,66 @@
+                                                          Ministerul Educaţiei Naționale
+                                                     Centrul Naţional de Evaluare şi Examinare
+                                              Examenul de bacalaureat naţional 2018
+                                                          Proba E. c)
+                                                     Matematică M_şt-nat
+                                                                                                                            Varianta 5
+Filiera teoretică, profilul real, specializarea ştiinţe ale naturii
+• Toate subiectele sunt obligatorii. Se acordă 10 puncte din oficiu.
+• Timpul de lucru efectiv este de 3 ore.
+SUBIECTUL I                                                                                                             (30 de puncte)
+ 5p 1. Arătați că 1 + i + ( i − 1)(1 + i ) − ( i − 1) = 0 , unde i 2 = −1 .
+ 5p 2. Se consideră funcția f : ℝ → ℝ , f ( x ) = x 2 − 2 x + 1 . Calculați ( f                              f )(1) .
+
+ 5p 3. Rezolvați în mulțimea numerelor reale ecuația log 2 x − 5 x + 7 = log 2 3 .
+                                                            2
+                                                                                           (             )
+ 5p 4. Calculaţi probabilitatea ca, alegând un număr din mulțimea numerelor naturale pare de două cifre,
+    acesta să fie divizibil cu 5 .
+ 5p 5. În reperul cartezian xOy se consideră punctele A ( 2,3) , B ( −2,1) , C ( 4,3) și D ( 8,5 ) .
+    Demonstrați că patrulaterul ABCD este paralelogram.
+                                                                    π
+ 5p 6. Arătați că sin x + 3cos x = 2 2 , știind că tg x = 1 și x ∈  0,  .
+                                                                    2
+SUBIECTUL al II-lea                                                                                                     (30 de puncte)
+                                       a 5
+    1. Se consideră matricea X ( a ) =     , unde a este număr real.
+                                       1 a
+ 5p a) Arătați că det ( X (1) ) = −4 .
+ 5p b) Demonstrați că X ( − a ) + X ( a ) = X ( −2018 ) + X ( 2018 ) , pentru orice număr real a .
+ 5p c) Determinaţi perechile de numere reale ( a, b ) pentru care X ( a ) X ( b ) = X ( a ) + X ( b ) .
+        2. Se consideră polinomul f = X 3 − 2 X 2 − X + m , unde m este număr real.
+ 5p a) Pentru m = 2 , arătați că f ( 2 ) = 0 .
+ 5p b) Arătați că, dacă polinomul f se divide cu X + 1 , atunci polinomul f se divide cu X 2 − 3 X + 2 .
+                                                                                          x1    x     x
+ 5p c) Determinați numărul real nenul m , știind că                                           + 2 + 3 = 6 , unde x1 , x2 și x3 sunt
+                                                                                         x2 x3 x3 x1 x1x2
+        rădăcinile polinomului f .
+SUBIECTUL al III-lea                                                                                                    (30 de puncte)
+                                                                                          x   x +1 x + 2
+        1. Se consideră funcţia f : ( −1, +∞ ) → ℝ , f ( x ) =                              +     +      .
+                                                                                        x +1 x + 2 x + 3
+                                         1                   1                 1
+ 5p a) Arătaţi că f ' ( x ) =                        +                  +               , x ∈ ( −1, +∞ ) .
+                                      ( x + 1)   2
+                                                         ( x + 2)   2
+                                                                            ( x + 3)2
+ 5p b) Determinaţi ecuaţia asimptotei orizontale spre +∞ la graficul funcţiei f .
+ 5p c) Determinați imaginea funcției f .
+        2. Se consideră funcţia f : ( 0, +∞ ) → ℝ , f ( x ) = 3 x 2 + 2 x + 1 + ln x .
+                         2
+ 5p a) Arătați că ∫ ( f ( x ) − ln x ) dx = 11 .
+                         1
+                         e
+                             f ( x)          3e2 + 4e − 4
+ 5p b) Arătați că
+                  ∫            x
+                                      dx =
+                                                  2
+                                                          .
+                         1
+ 5p c) Determinați numărul real a , a > 1 , știind că suprafața plană delimitată de graficul funcției f , axa
+        Ox și dreptele de ecuații x = 1 și x = a are aria egală cu a 3 + a 2 + a − 2 .
+Probă scrisă la matematică M_şt-nat                                                                                           Varianta 5
+Filiera teoretică, profilul real, specializarea ştiinţe ale naturii
+                                                                Pagina 1 din 1
+

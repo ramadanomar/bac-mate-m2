@@ -1,0 +1,80 @@
+                                                     Ministerul Educaţiei și Cercetării
+                                                 Centrul Naţional de Evaluare şi Examinare
+                                              Examenul de bacalaureat naţional 2020
+                                                          Proba E. c)
+                                                         Matematică M_şt-nat
+                                                                                                                       Test 1
+Filiera teoretică, profilul real, specializarea ştiinţe ale naturii
+ Toate subiectele sunt obligatorii. Se acordă 10 puncte din oficiu.
+ Timpul de lucru efectiv este de 3 ore.
+SUBIECTUL I                                                                                                   (30 de puncte)
+ 5p 1. Determinaţi suma primilor trei termeni ai progresiei geometrice  bn  , știind că primul termen
+                                                                             n 1
+        este b1  2 și rația este q  3 .
+ 5p 2. Se consideră funcțiile f :  , f  x   x 2  3x  2 și g :  , g  x   2 x  4 . Calculați
+    suma dintre abscisele punctelor de intersecție a graficelor celor două funcții.
+ 5p 3. Rezolvați în mulțimea numerelor reale ecuația 2 x  3  x .
+ 5p 4. Calculaţi probabilitatea ca, alegând un număr din mulțimea A                          1, 2, 3, , 50 , acesta să nu
+    fie număr natural.
+ 5p 5. În reperul cartezian xOy se consideră punctele A  2,3 , B  2,1 și C  2,5  . Determinați ecuația
+    medianei din A a triunghiului ABC .
+ 5p 6. Determinați x   0,   , știind că  2sin x  cos x 2  4cos x sin x  cos x   4 .
+
+SUBIECTUL al II-lea                                                                                           (30 de puncte)
+                                             x 3
+        1. Se consideră matricele A  x          , unde x este număr real.
+                                             3 x 
+ 5p a) Arătați că det  A  x    x 2  9 , pentru orice număr real x .
+ 5p b) Demonstrați că A  2020  x   A  2020  x   2 A  2020  , pentru orice număr real x .
+ 5p c) Determinați numărul natural n , pentru care A  n  A  2  n   2 A  6  .
+        2. Pe mulțimea M   0,   se definește legea de compoziție asociativă x  y  x 2  y 2 .
+ 5p a) Arătați că N  33  31 este un număr natural.
+ 5p b) Determinați numărul x  M pentru care  x  x  x 2  300 .
+
+ 5p c) Se consideră funcția f :  ,0   0,   , f  x   2020 x . Arătați că f  x  y   f  x   f  y  ,
+        pentru orice x, y   ,0 .
+
+SUBIECTUL al III-lea                                                                                          (30 de puncte)
+                                                                        x2
+        1. Se consideră funcţia f :                   , f  x                 .
+                                                                        x2  5
+                                     5  x  x  1
+ 5p a) Arătaţi că f '  x                             , x        .
+                                       x  5
+                                          2        2
+
+
+ 5p b) Determinaţi ecuaţia asimptotei orizontale spre  la graficul funcţiei f .
+                         1               1
+ 5p c) Demonstraţi că   f  x   , pentru orice număr real x .
+                         2              10
+                                                          1  3ln x                               ln x
+    2. Se consideră funcţiile f :  0,    , f  x         4
+                                                                    și F :  0,    , F  x   3 .
+                                                              x                                    x
+ 5p a) Arătați că funcția F este o primitivă a funcției f .
+
+
+Probă scrisă la matematică M_şt-nat                                                                                     Test 1
+Filiera teoretică, profilul real, specializarea ştiinţe ale naturii
+                                                                Pagina 1 din 2
+                                                   Ministerul Educaţiei și Cercetării
+                                               Centrul Naţional de Evaluare şi Examinare
+                        e
+ 5p b) Calculați  f  x  dx .
+                        1
+                         e2
+                                             3
+ 5p c) Arătați că  x F  x  dx 
+                     2
+                                               .
+                          e
+                                             2
+
+
+
+
+Probă scrisă la matematică M_şt-nat                                                        Test 1
+Filiera teoretică, profilul real, specializarea ştiinţe ale naturii
+                                                                Pagina 2 din 2
+

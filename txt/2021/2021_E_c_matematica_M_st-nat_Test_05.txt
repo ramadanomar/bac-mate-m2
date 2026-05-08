@@ -1,0 +1,85 @@
+                                                         Ministerul Educaţiei
+                                           Centrul Naţional de Politici și Evaluare în Educație
+
+                                           Examenul naţional de bacalaureat 2021
+                                                       Proba E. c)
+                                                         Matematică M_şt-nat
+                                                                                                                 Testul 5
+Filiera teoretică, profilul real, specializarea ştiinţe ale naturii
+• Toate subiectele sunt obligatorii. Se acordă zece puncte din oficiu.
+• Timpul de lucru efectiv este de trei ore.
+SUBIECTUL I                                                                                               (30 de puncte)
+                                               1
+ 5p 1. Arătați că ( 2 − lg 40 ) ⋅                        =1 .
+                                         lg 5 − lg 2 2
+                                           2
+
+ 5p 2. Determinați valorile reale ale lui m pentru care soluția ecuației 2 x − m 2 + 1 = 0 este număr real
+    strict mai mic decât 0 .
+                                                                           2
+ 5p 3. Rezolvaţi în mulţimea numerelor reale ecuaţia 2 x + x = 42 x .
+ 5p 4. Calculaţi probabilitatea ca, alegând un număr n din mulțimea numerelor naturale de o cifră, acesta
+        să verifice inegalitatea ( n + 1)!− n ! ≤ n + 2 .
+ 5p 5. În reperul cartezian xOy se consideră punctele A ( −6,6 ) și B ( 0, 2 ) . Determinați coordonatele
+                               
+    punctului C , știind că AO = 2 BC .
+ 5p 6. Determinați numerele reale a , a > −2 , știind că a 2 + 1 și a + 2 sunt lungimile ipotenuzei,
+    respectiv razei cercului circumscris unui triunghi dreptunghic.
+SUBIECTUL al II-lea                                                                                       (30 de puncte)
+
+                                           1 0                  a
+                                                                  
+        1. Se consideră matricea A ( a ) =  1 0                1  , unde a ∈ ( 0, +∞ ) .
+                                           a 1                 1 
+                                           
+ 5p a) Arătați că det ( A ( 4 ) ) = 1 .
+ 5p b) Demonstrați că det ( A ( a ) ⋅ A (1) − A ( a + 1) ) > 0 , pentru orice a ∈ ( 0, +∞ ) .
+                                        2     2
+                                                   ( ) ( ) ( )
+                                                    2           2
+                                                                                     ( )
+ 5p c) Arătați că matricea B ( n ) = A 1 + A 2 + A 3 + ... + A n este inversabilă, pentru orice număr
+        natural n , n ≥ 2 .
+        2. Pe mulțimea numerelor reale se definește legea de compoziție asociativă x  y = 3 ( xy + 4) − 3( x + y ) .
+ 5p a) Arătați că          32= 3.
+ 5p b) Demonstrați că x  y = 3 x − 3          (         )( y − 3 ) + 3 , pentru orice numere reale x și y .
+                               1     1             1
+
+ 5p c) Calculați 31  3 2  3 3 …  3 2021 .
+SUBIECTUL al III-lea                                                                                      (30 de puncte)
+
+                                                   x − arctg x, x ∈ ( −∞,0 )
+                                                  
+    1. Se consideră funcţia f : ℝ → ℝ , f ( x ) =      5x                     .
+                                                   2          , x ∈ [ 0, +∞ )
+                                                  x + x + 4
+ 5p a) Arătaţi că funcția f este continuă pe ℝ .
+ 5p b) Demonstrați că funcția f este crescătoare pe ( −∞,0 ) .
+ 5p c) Demonstrați că f ( x ) ≤ 1 , pentru orice număr real x .
+
+
+Probă scrisă la matematică M_şt-nat                                                                               Testul 5
+Filiera teoretică, profilul real, specializarea ştiinţe ale naturii
+                                                                Pagina 1 din 2
+                                                         Ministerul Educaţiei
+                                           Centrul Naţional de Politici și Evaluare în Educație
+
+                                                                          x +1
+        2. Se consideră funcţia f : ( 0, +∞ ) → ℝ , f ( x ) =            2
+                                                                                 .
+                                                                        x + 2x
+                         5
+ 5p a) Arătați că ∫ x ( x + 2 ) f ( x ) dx = 16 .
+                         1
+                        3
+ 5p b) Calculați ∫ f ( x ) dx .
+                        1
+ 5p c) Demonstrați că orice primitivă F a funcției f este concavă.
+
+
+
+
+Probă scrisă la matematică M_şt-nat                                                               Testul 5
+Filiera teoretică, profilul real, specializarea ştiinţe ale naturii
+                                                                Pagina 2 din 2
+

@@ -1,0 +1,74 @@
+                                                   Ministerul Educaţiei și Cercetării
+                                               Centrul Naţional de Evaluare şi Examinare
+                                           Examenul de bacalaureat naţional 2020
+                                                       Proba E. c)
+                                                  Matematică M_şt-nat
+                                                                                                                      Test 7
+Filiera teoretică, profilul real, specializarea ştiinţe ale naturii
+ Toate subiectele sunt obligatorii. Se acordă 10 puncte din oficiu.
+ Timpul de lucru efectiv este de 3 ore.
+SUBIECTUL I                                                                                                 (30 de puncte)
+ 5p 1. Determinaţi suma primilor cinci termeni ai progresiei geometrice  bn n1 , știind că b1  1 și b2  2 .
+ 5p 2. Se consideră funcția f :                     , f  x   3x 2  11x  6 . Determinați mulțimea valorilor reale ale lui
+        x pentru care punctele A  x, f  x   sunt situate sub axa Ox .
+ 5p 3. Rezolvați în mulțimea numerelor reale ecuația lg 1  x   lg  7  x   1 .
+ 5p 4. Determinați numărul natural n , n  2 , pentru care Cn1  Cn2  6 .
+                                                                                      
+ 5p 5. În reperul cartezian xOy se consideră punctul A 2a  1, a 2 , unde a este număr real. Determinați
+        numerele reale a pentru care punctul A aparține dreptei d de ecuație y  x  4 .
+                                                                                     12
+ 5p 6. Determinați cos 2x , știind că x este număr real și sin x                       .
+                                                                                     13
+SUBIECTUL al II-lea                                                                                         (30 de puncte)
+                                        1 1 2                          x  y  2z  1
+                                                                       
+    1. Se consideră matricea A  a    1 2 1  și sistemul de ecuații  x  2 y  z  2 , unde a este
+                                       a 1   1                         ax  y  z  3
+                                                                        
+    număr real.
+ 5p a) Arătați că det  A 1   9 .
+ 5p b) Demonstrați că suma elementelor matricei B  a   A  a   A  a  nu depinde de numărul real a .
+ 5p c) Pentru a  2 , arătați că sistemul de ecuații este incompatibil.
+    2. Pe mulțimea numerelor reale se definește legea de compoziție x  y  xy  m  x  y  , unde m este
+    număr real.
+ 5p a) Arătați că  1  1  1 , pentru orice număr real m .
+ 5p b) Demonstrați că x  y   x  m  y  m   m , pentru orice numere reale x , y și m .
+                                                    2
+
+
+ 5p c) Pentru m  1 , determinați numerele reale x pentru care 5x  5 x1  1 .
+SUBIECTUL al III-lea                                                                                        (30 de puncte)
+                                                                         2 1
+        1. Se consideră funcţia f :  0,               , f  x        .
+                                                                          x x
+ 5p a) Arătaţi că f '  x   1  x , x   0,   .
+                                 x2
+ 5p b) Determinaţi ecuaţia asimptotei spre  la graficul funcţiei f .
+                             f ' x
+ 5p c) Calculați lim                 .
+                        x 1 x  1
+                                                                                  1
+        2. Se consideră funcţiile             f :  0,        ,    f  x       e x  m , unde m este număr real, și
+                                                                                  x
+        F :  0,         , F  x   ln x  e x  4 x  1 .
+ 5p a) Determinați numărul real m astfel încât funcția F să fie o primitivă a funcției f .
+
+Probă scrisă la matematică M_şt-nat                                                                                     Test 7
+Filiera teoretică, profilul real, specializarea ştiinţe ale naturii
+                                                                Pagina 1 din 2
+                                                   Ministerul Educaţiei și Cercetării
+                                               Centrul Naţional de Evaluare şi Examinare
+                                           e
+ 5p b) Pentru m  4 , calculați  f  x  dx .
+                                           1
+                                          2
+ 5p c) Pentru m  0 , calculați  x f  x  dx .
+                                          1
+
+
+
+
+Probă scrisă la matematică M_şt-nat                                                        Test 7
+Filiera teoretică, profilul real, specializarea ştiinţe ale naturii
+                                                                Pagina 2 din 2
+

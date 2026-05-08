@@ -1,0 +1,88 @@
+                                                 Ministerul Educaţiei și Cercetării
+                                        Centrul Naţional de Politici și Evaluare în Educație
+                                           Examenul de bacalaureat naţional 2020
+                                                       Proba E. c)
+                                                       Matematică M_şt-nat
+                                                                                                                            Test 16
+Filiera teoretică, profilul real, specializarea ştiinţe ale naturii
+ Toate subiectele sunt obligatorii. Se acordă 10 puncte din oficiu.
+ Timpul de lucru efectiv este de 3 ore.
+SUBIECTUL I                                                                                                       (30 de puncte)
+
+ 5p     1. Determinați partea întreagă a numărului 2  3 5 .
+ 5p 2. Se consideră funcțiile f :                       , f  x   x2  4 x  5 , g :          , g  x   2  x și h :             ,
+        h  x   2  x . Arătați că  f g  x    f h  x  , pentru orice număr real x .
+ 5p 3. Rezolvaţi în mulţimea numerelor reale ecuaţia x  3  3  x  2 3 .
+ 5p 4. Se consideră mulțimea A  1,2,3, ,30 . Determinați numărul de elemente ale mulțimii A care sunt
+    divizibile cu 2 sau cu 3 .
+ 5p 5. Se consideră triunghiul ABC , punctul G , centrul său de greutate și punctele M și N astfel încât
+           1                2
+    BM  BA și CN  CA . Arătați că punctele M , N și G sunt coliniare.
+           4                5
+                                                                        1
+ 5p 6. Arătaţi că, dacă triunghiul ABC este înscris într-un cerc de rază , atunci cos2 A  1  BC 2 .
+                                                                        2
+SUBIECTUL al II-lea                                                                                               (30 de puncte)
+
+                                           2 0
+    1. Se consideră matricea A  a             , unde a este număr real.
+                                           a 2
+ 5p a) Arătați că det  A  a    4 , pentru orice număr real a .
+ 5p b) Arătați că A  a   A  b   2 A  a  b  , pentru orice numere reale a și b .
+ 5p c) Determinați numărul real x și numărul natural n pentru care A 1  A  2    A  5  2n A  x  .
+    2. Pe mulțimea numerelor reale se definește legea de compoziție x y  x  y  7 .
+ 5p a) Arătați că 5 2  0 .
+ 5p b) Se consideră funcția f :  0,                    , f  x   7  log 7 x . Arătați că f  x  f  y   f  xy  , pentru
+        orice x, y   0,   .
+ 5p c) Demonstrați că a 2 b2  0 , pentru orice numere întregi a și b .
+SUBIECTUL al III-lea                                                                                              (30 de puncte)
+
+        1. Se consideră funcţia f :                , f  x   e 2 x  x  5 .
+ 5p a) Arătaţi că f '  x   e 2 x  2 x  9  , x          .
+                              f ' x
+ 5p b) Calculați lim                  .
+                        x  f  x 
+
+                                    e9
+ 5p c) Arătaţi că e 
+                   2x
+                                            , pentru orice x   ,5 .
+                                 2 5  x 
+
+                                                    , f  x 
+                                                                     x
+        2. Se consideră funcţia f :                                       .
+                                                                   x 1
+                                                                     2
+
+                         2
+ 5p a) Arătaţi că  f  x  x  1 dx  2 .
+                             2
+
+                         0
+Probă scrisă la matematică M_şt-nat                                                                                           Test 16
+Filiera teoretică, profilul real, specializarea ştiinţe ale naturii
+                                                                Pagina 1 din 2
+                                                 Ministerul Educaţiei și Cercetării
+                                        Centrul Naţional de Politici și Evaluare în Educație
+                         2
+                                  1                 2 5
+ 5p b) Arătați că   f  x   f    dx  5  2  ln       .
+                  1               x                 1  2
+
+                                                                                    
+                                                          x
+                                                  t         x
+                                                               
+ 5p c) Determinați a  1,   astfel încât  f e dt  ln e  e  1  ln a  1 , pentru orice număr real x .
+                                                                2x
+
+                                                          0
+
+
+
+
+Probă scrisă la matematică M_şt-nat                                                                   Test 16
+Filiera teoretică, profilul real, specializarea ştiinţe ale naturii
+                                                                Pagina 2 din 2
+

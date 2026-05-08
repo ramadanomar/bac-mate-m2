@@ -1,0 +1,61 @@
+                                                      Ministerul Educaţiei Naționale
+                                                 Centrul Naţional de Evaluare şi Examinare
+                                           Examenul de bacalaureat naţional 2018
+                                                       Proba E. c)
+                                                            Matematică M_şt-nat
+                                                                                                        Varianta 3
+Filiera teoretică, profilul real, specializarea ştiinţe ale naturii
+• Toate subiectele sunt obligatorii. Se acordă 10 puncte din oficiu.
+• Timpul de lucru efectiv este de 3 ore.
+SUBIECTUL I                                                                                        (30 de puncte)
+ 5p 1. Determinaţi al doilea termen al progresiei aritmetice ( an )n≥1 , știind că a1 = 7 și a3 = 15 .
+ 5p 2. Se consideră funcția f : ℝ → ℝ , f ( x ) = 3 x + 2 . Determinaţi numerele naturale n , pentru care
+         f (n) < 8 .
+ 5p 3. Rezolvaţi în mulţimea numerelor reale ecuaţia x 2 − 1 = x + 1 .
+ 5p 4. Determinaţi numărul submulțimilor cu trei elemente ale mulțimii {0, 1, 2, 3, 4} .
+                                                                  x
+ 5p 5. În reperul cartezian xOy se consideră dreptele d1 : y =      + 2 și d 2 : y = ( m − 3) x + 1 , unde m este
+                                                                  2
+        număr real. Determinați numărul real m , pentru care dreptele d1 și d 2 sunt perpendiculare.
+                                           1                             3
+                                             , atunci ( sin x + cos x ) = .
+                                                                       2
+ 5p 6. Arătaţi că, dacă sin 2 x =
+                                           2                             2
+SUBIECTUL al II-lea                                                                                (30 de puncte)
+                                           a b
+    1. Se consideră matricea X ( a, b ) =        , unde a și b sunt numere reale.
+                                           9b a 
+ 5p a) Arătați că det ( X ( 3,1) ) = 0 .
+ 5p b) Demonstrați că X ( a, b ) X ( c, d ) = X ( ac + 9bd , ad + bc ) , pentru orice numere reale a , b , c și d .
+ 5p c) Determinați perechile de numere întregi ( m, n ) pentru care det ( X ( m, n ) ) = 1 .
+        2. Se consideră polinomul f = 2 X 3 − 4 X 2 − 7 X + m , unde m este număr real.
+ 5p a) Pentru m = 9 , arătați că f (1) = 0 .
+ 5p b) Determinați numărul real m pentru care polinomul f este divizibil cu X + 2 .
+ 5p c) Determinați numărul real m , știind că suma a două rădăcini ale polinomului f este egală cu 1.
+SUBIECTUL al III-lea                                                                               (30 de puncte)
+        1. Se consideră funcţia f : ℝ → ℝ , f ( x ) = ( x − 1) e x + 1 .
+ 5p a) Arătaţi că f ' ( x ) = xe x , x ∈ ℝ .
+ 5p b) Determinați ecuația asimptotei orizontale spre −∞ la graficul funcției f .
+                              n
+ 5p c) Demonstrați că n e ≤         , pentru orice număr natural n , n ≥ 2 .
+                            n −1
+    2. Se consideră funcția f : [ 2, +∞ ) → ℝ , f ( x ) = x x − 2 .
+                         3
+                                                  4
+ 5p a) Arătați că ∫ f ( x ) x − 2 dx =              .
+                         2
+                                                  3
+ 5p b) Arătați că volumul corpului obținut prin rotația în jurul axei Ox a graficului funcției
+                               f ( x + 2)
+    g : [ 0,1] → ℝ , g ( x ) =            ⋅ e x este egal cu π .
+                                 x+2
+                                x
+                                             1
+                                ∫ f ( t ) ⋅ t − 2 dt
+ 5p c) Calculați lim 3                                  .
+                        x →+∞           x2
+Probă scrisă la matematică M_şt-nat                                                                       Varianta 3
+Filiera teoretică, profilul real, specializarea ştiinţe ale naturii
+                                                                Pagina 1 din 1
+

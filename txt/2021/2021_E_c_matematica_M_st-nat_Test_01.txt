@@ -1,0 +1,91 @@
+                                                        Ministerul Educaţiei
+                                          Centrul Naţional de Politici și Evaluare în Educație
+
+                                            Examenul naţional de bacalaureat 2021
+                                                        Proba E. c)
+                                                   Matematică M_şt-nat
+                                                                                                           Testul 1
+Filiera teoretică, profilul real, specializarea ştiinţe ale naturii
+ Toate subiectele sunt obligatorii. Se acordă zece puncte din oficiu.
+ Timpul de lucru efectiv este de trei ore.
+SUBIECTUL I                                                                                      (30 de puncte)
+
+                                                                 este întreg.
+                                                                 2
+ 5p 1. Arătați că numărul a  3  4 3  2  3
+
+ 5p 2. Se consideră funcțiile f : ℝ  ℝ , f  x   2 x  3 și g : ℝ  ℝ , g  x   4 x 2  2 x . Determinați
+    abscisele punctelor de intersecție a graficelor funcțiilor f și g .
+                                                                           2
+ 5p 3. Rezolvaţi în mulţimea numerelor reale ecuația 2 x  4 x  2  64  2 x .
+ 5p 4. Calculaţi probabilitatea ca, alegând un număr a din mulțimea A  2, 1, 1, 3,4 , acesta să verifice
+    inegalitatea a 2  2a  1  3 .
+ 5p 5. În reperul cartezian xOy se consideră paralelogramul MNPQ cu M  2,3 , N  5, 4  și P  4,0  .
+    Determinați ecuația dreptei MQ .
+                                                                                                 AB  AC  BC
+ 5p 6. Triunghiul ABC este înscris într-un cerc de rază 5 . Arătați că sin A  sin B  sin C                 .
+                                                                                                    1000
+SUBIECTUL al II-lea                                                                              (30 de puncte)
+                                               a     a  2
+        1. Se consideră matricea A  a, b                , unde a și b sunt numere reale.
+                                               b  1 b 1 
+ 5p a) Arătați că det  A 1,0    0 .
+ 5p b) Demonstrați că, dacă a   ,0  şi b   0,   , atunci matricea A  a, b  este inversabilă.
+ 5p c) Determinați matricea X  M2  ℝ  pentru care A 1,3  X  A  2,1 .
+                                                                                                                2
+        2. Pe mulțimea numerelor reale se definește legea de compoziție asociativă x  y  3 xy   x  y       .
+                                                                                                                3
+                               7
+ 5p a) Arătați că 1   1   .
+                               3
+                                     1    1 1
+ 5p b) Demonstrați că x  y  3  x   y    , pentru orice numere reale x și y .
+                                     3    3 3
+                     1    1           1
+ 5p c) Calculați 1         …           .
+                      2    3         2021
+
+SUBIECTUL al III-lea                                                                             (30 de puncte)
+                                                                       1
+        1. Se consideră funcția f : ℝ  ℝ , f  x   1              2
+                                                                               .
+                                                                     x 1
+                                          2x
+ 5p a) Arătați că f '  x                            , xℝ .
+                                              
+                                                   2
+                                        x2  1
+ 5p b) Demonstrați că dreapta de ecuație y  2021 este paralelă cu asimptota spre  la graficul funcției
+     f .
+ 5p c) Determinați punctele de inflexiune ale funcției f .
+
+
+Probă scrisă la matematică M_şt-nat                                                                        Testul 1
+Filiera teoretică, profilul real, specializarea ştiinţe ale naturii
+                                                                Pagina 1 din 2
+                                                         Ministerul Educaţiei
+                                           Centrul Naţional de Politici și Evaluare în Educație
+        2. Se consideră funcția f : ℝ  ℝ , f  x   e x sin x .
+                         2
+                             f  x
+ 5p a) Arătați că                    dx  e  e  1 .
+                         1
+                           sin x
+                        
+                         2
+ 5p b) Calculați  f  x  dx .
+                         0
+                                   
+                         2 f x       
+                                    2         ln 2
+ 5p c) Arătați că                       dx        .
+                               f  x           e
+                         6
+
+
+
+
+Probă scrisă la matematică M_şt-nat                                                               Testul 1
+Filiera teoretică, profilul real, specializarea ştiinţe ale naturii
+                                                                Pagina 2 din 2
+

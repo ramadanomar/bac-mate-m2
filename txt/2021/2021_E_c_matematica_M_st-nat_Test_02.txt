@@ -1,0 +1,86 @@
+                                                             Ministerul Educației
+                                               Centrul Național de Politici și Evaluare în Educație
+                                               Examenul național de bacalaureat 2021
+                                                           Proba E. c)
+                                                      Matematică M_şt-nat
+                                                                                                             Testul 2
+Filiera teoretică, profilul real, specializarea științe ale naturii
+• Toate subiectele sunt obligatorii. Se acordă zece puncte din oficiu.
+• Timpul de lucru efectiv este de trei ore.
+SUBIECTUL I                                                                                           (30 de puncte)
+
+ 5p 1. Determinați modulul celui de-al cincilea termen al progresiei geometrice ( bn )n≥1 , știind că b1 = −1
+        și b2 = 3 .
+ 5p 2. Se consideră funcția f : ℝ → ℝ , f ( x ) = −2 x 2 + 7 x + 9 . Determinați mulțimea valorilor reale ale lui
+        x pentru care f ( x ) > 0 .
+ 5p 3. Rezolvați în mulțimea numerelor reale ecuația log3 ( x − 1) = log 3 ( 6 − x ) − 2 .
+ 5p 4. Determinați numărul natural n , n ≥ 2 , pentru care Cnn −2 − An1 = 5 .
+ 5p 5. În reperul cartezian xOy se consideră punctul A ( 3, − 1) , numărul real m și dreapta d de ecuație
+     y = ( m − 1) x − 2m . Determinați numărul real m pentru care distanța de la punctul A la dreapta d este
+    egală cu 0 .
+                                                                         2
+ 5p 6. Determinați cos (π − 2x ) , știind că x este număr real și cos x = .
+                                                                         3
+SUBIECTUL al II-lea                                                                         (30 de puncte)
+
+                                          3 1 −1                           3x + y − z = 1
+                                                                            
+    1. Se consideră matricea A ( a ) =  1 − a 1  și sistemul de ecuații  x − ay + z = 3 , unde a este
+                                          2 a −1                           2 x + ay − z = 2
+                                                                          
+    număr real.
+ 5p a) Arătați că det ( A ( 2 ) ) = −3 .
+ 5p b) Determinați numerele reale a pentru care matricea B ( a ) = A ( a ) ⋅ A ( a ) are două elemente egale
+    cu 0 .
+ 5p c) Pentru a = 1 , arătați că sistemul de ecuații nu are soluții.
+                                                                               1      1
+    2. Pe mulțimea numerelor reale se definește legea de compoziție x ∗ y = x + y − xy .
+                                                                               2      2
+ 5p a) Arătați că ( −3) ∗ 3 = 9 .
+                             1       1     1
+ 5p b) Demonstrați că x ∗ y =  −  x −  y −  , pentru orice numere reale x și y .
+                             4       2     2
+                                                 x   x−1 1
+ 5p c) Determinați numerele reale x pentru care 2 ∗ 4 = .
+                                                           4
+SUBIECTUL al III-lea                                                                                  (30 de puncte)
+
+                                                                                 3 4 x
+        1. Se consideră funcția f : ( 0, +∞ ) → ℝ , f ( x ) = −1 +                 − 2 .
+                                                                                 x   x
+
+ 5p a) Arătați că f ' ( x ) =
+                                           (
+                                     3 x 2− x          ) , x ∈ ( 0, +∞ ) .
+                                                   3
+                               x
+ 5p b) Determinați ecuația asimptotei orizontale spre +∞ la graficul funcției f .
+                               4x ⋅ f '( x )
+ 5p c) Calculați lim                           .
+                        x →4      x−4
+Probă scrisă la matematică M_şt-nat                                                                           Testul 2
+Filiera teoretică, profilul real, specializarea ştiinţe ale naturii
+                                                                Pagina 1 din 2
+                                                         Ministerul Educației
+                                           Centrul Național de Politici și Evaluare în Educație
+
+                                                                       2 xe x − 2 x + 1
+        2. Se consideră funcția f : ( 0, +∞ ) → ℝ , f ( x ) =                           .
+                                                                              x
+ 5p a) Arătați că funcția F : ( 0, +∞ ) → ℝ , F ( x ) = ln x + 2e x − 2 x + 2021 este o primitivă a funcției f .
+                            e
+ 5p b) Arătați că ∫ f ( x ) dx = 2e − 4e + 3 .
+                                   e
+
+                            1
+                        2
+ 5p c) Calculați ∫ x f ( x ) dx .
+                        1
+
+
+
+
+Probă scrisă la matematică M_şt-nat                                                                         Testul 2
+Filiera teoretică, profilul real, specializarea ştiinţe ale naturii
+                                                                Pagina 2 din 2
+

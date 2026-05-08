@@ -1,0 +1,60 @@
+                                                          Ministerul Educaţiei
+                                            Centrul Naţional de Politici și Evaluare în Educație
+                                            Examenul naţional de bacalaureat 2021
+                                                        Proba E. c)
+                                                   Matematică M_şt-nat
+                                                                                                                   Testul 9
+Filiera teoretică, profilul real, specializarea ştiinţe ale naturii
+• Toate subiectele sunt obligatorii. Se acordă zece puncte din oficiu.
+• Timpul de lucru efectiv este de trei ore.
+SUBIECTUL I                                                                                               (30 de puncte)
+
+ 5p 1. Determinați al patrulea termen al progresiei aritmetice ( an )n1 , știind că a3 = 5 şi a5 = 11 .
+ 5p 2. Se consideră funcţia f :               → , f ( x) = x2 + 1 . Determinaţi numărul real a știind că f (a) = f (a + 1) .
+ 5p 3. Rezolvaţi în mulţimea numerelor reale ecuaţia x 2 − x + 13 = x + 1 .
+ 5p 4. Calculaţi probabilitatea ca, alegând un număr din mulțimea numerelor naturale de două cifre,
+    acesta să aibă cifrele strict mai mici decât 3 .
+ 5p 5. În reperul cartezian xOy se consideră punctele A ( 2,4 ) , B ( −1,1) şi C ( 3, a ) , unde a este număr
+    real. Determinaţi numărul real a pentru care dreptele OC și AB sunt perpendiculare.
+                                                                  
+ 5p 6. Arătaţi că, pentru orice număr real x , cos  x +  + cos  x −  = cos x .
+                                                       3           3
+SUBIECTUL al II-lea                                                                                       (30 de puncte)
+
+                                        1 + 5 x −2 x 
+    1. Se consideră matricea A ( x ) =                , unde x este număr real.
+                                        10 x 1 − 4 x 
+ 5p a) Arătați că det ( A (1) ) = 2 .
+ 5p b) Demonstraţi că A ( x )  A ( y ) = A ( x + y + xy ) , pentru orice numere reale x şi y .
+ 5p c) Determinaţi perechile de numere întregi ( m, n ) pentru care matricea A ( m ) este inversa matricei
+         A( n) .
+    2. Pe mulţimea numerelor reale se defineşte legea de compoziţie x y = xy + x + 2ay , unde a este
+    număr real.
+ 5p a) Arătați că 1 0 = 1 , pentru orice număr real a .
+ 5p b) Determinaţi numărul real a , știind că x 1  4 dacă și numai dacă x  ( 3, + ) .
+                                                                                                   1
+ 5p c) Arătaţi că legea de compoziţie „ ” este asociativă dacă şi numai dacă a =                     .
+                                                                                                   2
+SUBIECTUL al III-lea                                                                                      (30 de puncte)
+                                                                 x
+        1. Se consideră funcţia f :           →     , f ( x) =        .
+                                                                 ex
+ 5p a) Arătaţi că e x ( f ( x ) + f ' ( x ) ) = 1 , pentru orice număr real x .
+ 5p b) Determinaţi ecuația asimptotei orizontale spre + la graficul funcţiei f .
+ 5p c) Demonstrați că dreapta de ecuație y = x este tangentă la graficul funcţiei f .
+        2. Se consideră funcţia f :           →     , f ( x ) = sin x .
+                         
+ 5p a) Arătaţi că  f ( x ) dx = 2 .
+                         0
+                        
+ 5p b) Calculaţi  xf ( x ) dx .
+                        0
+                        1               1
+ 5p c) Arătaţi că  f ( x ) dx   f ( x ) dx .
+                                    2
+
+                         0              0
+Probă scrisă la matematică M_şt-nat                                                                                 Testul 9
+Filiera teoretică, profilul real, specializarea ştiinţe ale naturii
+                                                                Pagina 1 din 1
+

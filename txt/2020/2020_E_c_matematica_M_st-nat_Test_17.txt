@@ -1,0 +1,57 @@
+                                                  Ministerul Educaţiei și Cercetării
+                                         Centrul Naţional de Politici și Evaluare în Educație
+                                             Examenul de bacalaureat naţional 2020
+                                                         Proba E. c)
+                                                          Matematică M_şt-nat
+                                                                                                                      Test 17
+Filiera teoretică, profilul real, specializarea ştiinţe ale naturii
+ Toate subiectele sunt obligatorii. Se acordă 10 puncte din oficiu.
+ Timpul de lucru efectiv este de 3 ore.
+SUBIECTUL I                                                                                                  (30 de puncte)
+ 5p 1. Se consideră progresia aritmetică  an       cu a1  1  3 3 și rația r  3 . Arătați că partea
+                                                n 1
+        fracționară a lui a5 este egală cu              3  1.
+
+ 5p 2. Se consideră f :  , f  x   x 2  1 . Arătați că numărul f  2   f  1  f  0   f 1  f  2 
+    este natural.
+ 5p 3. Rezolvați în mulțimea numerelor reale ecuația log3  5 x  1  2log3  x  1 .
+ 5p 4. Determinați numărul de mulțimi X cu proprietatea 1,2,3  X  1,2,3,4,5 .
+ 5p 5. Se consideră vectorii u  ai  3 j și v  2i  bj , unde a și b sunt numere reale. Determinați
+    numerele reale a și b , știind că 2u  3v  0 .
+ 5p 6. Se consideră triunghiul ABC , dreptunghic isoscel, cu ipotenuza BC  8 2 . Arătați că raza cercului
+        înscris în ABC este egală cu 4 2  2 .              
+SUBIECTUL al II-lea                                                                                          (30 de puncte)
+
+                                         1 0              1      a
+        1. Se consideră matricele I 2       și A  a    2        , unde a este număr real.
+                                         0 1               a   a 3 
+ 5p a) Arătați că det  A  a    0 , pentru orice număr real a .
+ 5p b) Determinați numerele reale x pentru care det  A  2   xI 2   0 .
+ 5p c) Arătați că, dacă A  a   A  b   A  b   A  a  , atunci a  b .
+        2. Pe mulțimea numerelor reale se definește legea de compoziție x  y  3 x 2  y 2 .
+ 5p a) Arătați că 0  8  4 .
+ 5p b) Demonstrați că legea de compoziție „  ” nu are element neutru.
+ 5p c) Demonstrați că există o infinitate de perechi  m, n  de numere naturale nenule pentru care numărul
+    m  n este natural nenul.
+SUBIECTUL al III-lea                                                                                         (30 de puncte)
+        1. Se consideră funcţia f :  1,                    , f  x  x  x 1 .
+
+ 5p a) Arătaţi că f '  x   2 x  1  1 , x   1,   .
+                               2 x 1
+ 5p b) Determinați intervalele de monotonie ale funcției f .
+ 5p c) Demonstrați că ln x  ln x  1  1  2 , pentru orice x   e,   .
+        2. Se consideră funcţia f :                                              
+                                                        , f  x   e x x2  4 x  5 .
+                         1
+                             f  x          10
+ 5p a) Arătaţi că                x
+                                      dx       .
+                         0    e               3
+ 5p b) Demonstrați că orice primitivă a funcției f este convexă.
+ 5p c) Determinați numerele reale a , b și c astfel încât funcția F :                                        
+                                                                                                , F  x   e x ax 2  bx  c   
+        este o primitivă a funcției f .
+Probă scrisă la matematică M_şt-nat                                                                                     Test 17
+Filiera teoretică, profilul real, specializarea ştiinţe ale naturii
+                                                                Pagina 1 din 1
+

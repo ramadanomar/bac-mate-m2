@@ -1,0 +1,77 @@
+                                                         Ministerul Educației
+                                           Centrul Național de Politici și Evaluare în Educație
+                                           Examenul național de bacalaureat 2021
+                                                       Proba E. c)
+                                                  Matematică M_şt-nat
+                                                                                                                         Testul 4
+Filiera teoretică, profilul real, specializarea ştiinţe ale naturii
+• Toate subiectele sunt obligatorii. Se acordă zece puncte din oficiu.
+• Timpul de lucru efectiv este de trei ore.
+SUBIECTUL I                                                                                                      (30 de puncte)
+ 5p 1. Determinați suma primilor șapte termeni ai progresiei aritmetice ( an )n1 , știind că a1 = −5 și rația
+        r = 8.
+ 5p 2. Determinați valorile reale nenule ale lui a pentru care ecuația ax 2 − x − a − 1 = 0 are două soluții
+    distincte în mulțimea numerelor reale.
+ 5p 3. Rezolvați în mulțimea numerelor reale ecuația 3x − 3 x3 + x 2 − 9 = 2 x .
+ 5p 4. Calculați 5 A32 − 3C53 .
+
+                                                                          (      )
+ 5p 5. Se consideră vectorii a = 2i + m j și b = 5i − m 2 + 1 j , unde m este număr real. Determinați
+
+    numerele reale m pentru care vectorii a și b sunt coliniari.
+ 5p 6. Se consideră triunghiul ABC cu AB  BC , AC = 6 , BC = 10 și aria egală cu 15 . Determinați
+    măsura unghiului C .
+SUBIECTUL al II-lea                                                                                              (30 de puncte)
+                                      1 −1        1 0
+        1. Se consideră matricele A =      , I2 =     și M ( a, b ) = aI 2 + bA , unde a și b sunt numere
+                                      1 −1        0 1
+        reale.
+ 5p a) Arătați că det A = 0 .
+ 5p b) Demonstrați că M ( a, b )  M ( x, y ) = M ( ax, ay + bx ) , pentru orice numere reale a , b , x și y .
+ 5p c) Arătați că, dacă x și y sunt numere reale pentru care matricele B = M ( x, 2 y ) + M ( y, 2 x ) și
+
+                 (         ) (            )
+        C = M x 2,1  M y 2,1 sunt egale, atunci x 2 + y 2 = 0 .
+        2. Pe mulțimea numerelor reale se definesc legile de compoziție                                 x  y = xy + 2 x + 2 y + 2 și
+        x y = x + y + 2.
+ 5p a) Arătați că (1  2 ) (1  3) = 1  ( 2 3) .
+ 5p b) Demonstrați că x  e = e , pentru orice număr real x , unde e este elementul neutru al legii de
+    compoziție „ ”.
+ 5p c) Determinați numărul natural n pentru care n  ( −n )  n ( −n ) .
+SUBIECTUL al III-lea                                                                                             (30 de puncte)
+                                                   x − 1 + x 2 − x + 1,                  x  ( −,0 )
+        1. Se consideră funcția f :    , f ( x) = 
+                                              →                                                         .
+                                                        x ln ( x + 1) ,                  x  0, + )
+ 5p a) Arătaţi că funcția f este continuă pe .
+ 5p b) Demonstrați că funcția f este convexă pe ( 0, + ) .
+ 5p c) Arătați că, pentru orice număr real a , a  0 , tangenta la graficul funcției f în punctul A ( a, f ( a ) )
+    nu este paralelă cu axa Ox .
+                                                               1                                1+ x x
+    2. Se consideră funcțiile f : ( 0, + ) → , f ( x ) = 2 x − și g : ( 0, +  ) → , g ( x ) =        .
+                                                               x                                  x2
+ 5p a) Demonstraţi că funcţia f este o primitivă a funcţiei g .
+Probă scrisă la matematică M_şt-nat                                                                                        Testul 4
+Filiera teoretică, profilul real, specializarea ştiinţe ale naturii
+                                                                Pagina 1 din 2
+                                                         Ministerul Educației
+                                           Centrul Național de Politici și Evaluare în Educație
+                        4
+ 5p b) Calculați  g ( x ) dx .
+                        1
+                        4
+                                                                                 1
+                                                                                  1
+ 5p c) Determinați numărul real m , m ( 0,1) , pentru care  f ( x ) g ( x ) dx = .
+                                                               2
+
+                                                            m
+                                                                                  3
+
+
+
+
+Probă scrisă la matematică M_şt-nat                                                               Testul 4
+Filiera teoretică, profilul real, specializarea ştiinţe ale naturii
+                                                                Pagina 2 din 2
+

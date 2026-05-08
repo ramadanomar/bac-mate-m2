@@ -1,0 +1,61 @@
+                                                   Ministerul Educaţiei și Cercetării
+                                               Centrul Naţional de Evaluare şi Examinare
+                                            Examenul de bacalaureat naţional 2020
+                                                        Proba E. c)
+                                                   Matematică M_şt-nat
+                                                                                                          Test 12
+Filiera teoretică, profilul real, specializarea ştiinţe ale naturii
+ Toate subiectele sunt obligatorii. Se acordă 10 puncte din oficiu.
+ Timpul de lucru efectiv este de 3 ore.
+SUBIECTUL I                                                                                    (30 de puncte)
+ 5p 1. Determinaţi termenul a 2 al unei progresiei aritmetice  an n 1 în care a1  2a2  a3  4 .
+                                                                                             1
+ 5p 2. Se consideră funcția f :      , f  x   x 2  x  6 . Arătați că numărul f  3  f   este natural.
+                                             
+                                                                                              3
+ 5p 3. Rezolvați în mulțimea numerelor reale ecuația log5  4  x   3  log5  24  x  .
+ 5p 4. Determinați numărul de elemente ale unei mulțimi care are exact 45 submulțimi cu două elemente.
+ 5p 5. Se consideră vectorii u  ai  3 j și v  i  j . Determinați numărul real a , știind că vectorii u  v și
+    3v sunt coliniari.
+ 5p 6. Un triunghi dreptunghic are catetele de lungime 6 , respectiv 8 . Determinați raza cercului înscris în
+    acest triunghi.
+SUBIECTUL al II-lea                                                                            (30 de puncte)
+                                         1 0              5  a 10 
+    1. Se consideră matricele I 2           și A  a               , unde a este număr real.
+                                         0 1               2 4  a 
+ 5p a) Arătați că det  A  0    0 .
+ 5p b) Determinați numărul real a , știind că A  a   A  a   A  0  .
+ 5p c) Determinați matricea X  2   cu proprietatea A  1  X  A  0  .
+    2. Pe mulțimea numerelor reale se definește legea de compoziție x  y  3x  2 y  1 .
+ 5p a) Arătați că 5  8  0 .
+ 5p b) Determinați numărul real x pentru care 2020 x  2020 x  2 .
+ 5p c) Demonstrați că există o infinitate de perechi  m, n  de numere întregi pentru care m  n  0 .
+SUBIECTUL al III-lea                                                                           (30 de puncte)
+
+        1. Se consideră funcţia f :                                
+                                                    , f  x   ln x  x 2  1 .  
+                                        1
+ 5p a) Arătaţi că f '  x      , x .
+                          x2  1
+ 5p b) Demonstrați că, pentru orice număr real nenul a , tangentele la graficul funcţiei f în punctele
+        A  a , f  a   și B   a , f  a   sunt paralele.
+                           f  x  f x
+ 5p c) Calculați lim                        .
+                     x        ln x
+        2. Se consideră funcţia f :  0,               , f  x   x  2ln  2 x  1 .
+                         1
+ 5p a) Arătaţi că   f  x   2ln  2 x  1  dx 
+                                                              1
+                                                                .
+                         0
+                                                              2
+                        1
+ 5p b) Calculați  f  x  dx .
+                        0
+                                                                     16 
+ 5p c) Dacă F este o primitivă a funcției f , arătați că F    F   .
+                                                                     5
+Probă scrisă la matematică M_şt-nat                                                                        Test 12
+Filiera teoretică, profilul real, specializarea ştiinţe ale naturii
+                                                                Pagina 1 din 1
+

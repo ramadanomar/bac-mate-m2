@@ -1,0 +1,64 @@
+                                                   Ministerul Educaţiei și Cercetării
+                                               Centrul Naţional de Evaluare şi Examinare
+                                           Examenul de bacalaureat naţional 2020
+                                                       Proba E. c)
+                                                  Matematică M_şt-nat
+                                                                                                                                Test 14
+Filiera teoretică, profilul real, specializarea ştiinţe ale naturii
+ Toate subiectele sunt obligatorii. Se acordă 10 puncte din oficiu.
+ Timpul de lucru efectiv este de 3 ore.
+SUBIECTUL I                                                                                                          (30 de puncte)
+ 5p 1. Arătați că numerele                 11  5 ,        6 și      11  5 sunt termeni consecutivi ai unei progresii
+    geometrice.
+                                                     1 x
+ 5p 2. Se consideră funcția f :  1,1                 , f  x   ln
+                                                            . Demonstrați că funcția f este impară.
+                                                     1 x
+                                                                3
+ 5p 3. Rezolvaţi în mulţimea numerelor reale ecuaţia 4 x  2 x  .
+                                                                4
+ 5p 4. Determinați numărul de submulțimi ordonate cu 3 elemente ale mulțimii 1,3,5,7 .
+ 5p 5. În reperul cartezian xOy se consideră punctele A  1, 2  , B  0,3 și C  1,2  . Determinați
+    ecuația dreptei AD , știind că ABCD este paralelogram.
+ 5p 6. Triunghiul ABC are AB  10 și AC  5 . Arătați că sin C  2sin B .
+SUBIECTUL al II-lea                                                                        (30 de puncte)
+                                              1 2 1                       x  2 y  z  1
+                                                                          
+    1. Se consideră matricea A  a    2 3 0  și sistemul de ecuații  2 x  3 y  1 , unde a
+                                              2 4 a                       2 x  4 y  az  2
+                                                                          
+    este număr real.
+ 5p a) Arătați că det  A  a    a  2 , pentru orice număr real a .
+ 5p b) Pentru a  0 , determinați inversa matricei A  a  .
+ 5p c) Pentru a  2 , rezolvați sistemul de ecuații.
+        2. Pe mulțimea numerelor reale se definește legea de compoziție asociativă x  y  5  x  2  y  2   2 .
+ 5p a) Arătați că x   2   2 , pentru orice număr real x .
+
+                                                                      e x  10
+ 5p b) Se consideră funcția f :                        , f  x              . Demonstrați că f  x  y   f  x   f  y  ,
+                                                                          5
+        pentru orice numere reale x și y .
+ 5p c) Determinați numărul real x , astfel încât x  x  x  23 .
+SUBIECTUL al III-lea                                                                                                 (30 de puncte)
+        1. Se consideră funcţia f :                , f  x   x2  4 x  5  x  2 .
+                                          x2
+ 5p a) Arătați că f '  x             1 , x  .
+                           x2  4 x  5
+ 5p b) Demonstrați că axa Ox este asimptotă orizontală spre  la graficul funcţiei f .
+ 5p c) Demonstrați că imaginea funcției f este intervalul  0,   .
+                                                                      x3  x  1                                  x2  1
+        2. Se consideră funcțiile f : 0,   , f  x                           și F : 0,   , F  x            ln  x  1 .
+                                                                      x2  x  1                                   x
+ 5p a) Arătați că funcția F este o primitivă a funcției f .
+                        2
+ 5p b) Calculați   x  1 f  x  dx .
+                        1
+                                                                          a
+                                                                                         1      a 1
+ 5p c) Determinați numărul real a , a  1 , astfel încât  f  x  dx                      ln      .
+                                                                          1
+                                                                                         2        2
+Probă scrisă la matematică M_şt-nat                                                                                                Test 14
+Filiera teoretică, profilul real, specializarea ştiinţe ale naturii
+                                                                Pagina 1 din 1
+

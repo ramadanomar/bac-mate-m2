@@ -1,0 +1,85 @@
+                                                   Ministerul Educaţiei și Cercetării
+                                               Centrul Naţional de Evaluare şi Examinare
+                                           Examenul de bacalaureat naţional 2020
+                                                       Proba E. c)
+                                                       Matematică M_şt-nat
+                                                                                                                        Test 9
+Filiera teoretică, profilul real, specializarea ştiinţe ale naturii
+ Toate subiectele sunt obligatorii. Se acordă 10 puncte din oficiu.
+ Timpul de lucru efectiv este de 3 ore.
+SUBIECTUL I                                                                                                   (30 de puncte)
+ 5p 1. Comparați numerele log2 16 și 3 125 .
+ 5p 2. Se consideră funcția f :  , f  x   x2   a  2 x  2a  1 , unde a este număr real.
+    Determinaţi numerele reale a pentru care graficul funcției f este tangent axei Ox .
+ 5p 3. Rezolvaţi în mulţimea numerelor reale ecuaţia 5x  x  2  53x 5 .
+                                                                            2
+
+
+ 5p 4. Demonstrați că numerele C41 , A42 și A52 sunt termeni consecutivi ai unei progresii aritmetice.
+ 5p 5. În reperul cartezian xOy se consideră punctele A  1,1 , B 1, a  și C  4,2a  1 , unde a este
+    număr real. Determinați numărul real a , pentru care punctele A , B și C sunt coliniare.
+ 5p 6. Determinați raza cercului circumscris triunghiului MNP , știind că MN  16 și m  P   30 .
+SUBIECTUL al II-lea                                                                                           (30 de puncte)
+                                        1 a 1                           x  ay  z  a
+                                                                        
+    1. Se consideră matricea A  a    1 1 a  și sistemul de ecuații  x  y  az  1 , unde a este
+                                        a 1 1                          ax  y  z  1
+                                                                        
+    număr real.
+ 5p a) Arătați că det  A 1   4 .
+ 5p b) Determinați mulțumea valorilor reale ale lui a pentru care matricea A  a  este inversabilă.
+ 5p c) Arătați că sistemul de ecuații nu admite nicio soluție  x0 , y0 , z0  pentru care x0  y0  z0 .
+        2. Pe mulțimea numerelor reale se definește legea de compoziție asociativă x  y  3 x 3  y 3  8 .
+ 5p a) Arătați că 2020   2020   2 .
+ 5p b) Determinați elementul neutru al legii de compoziție „  ”.
+ 5p c) Știind că  , este grup, demonstrați că funcția f :                           , f  x   x 3  8 este morfism de la
+        grupul  , la grupul  , .
+
+SUBIECTUL al III-lea                                                                                          (30 de puncte)
+                                                                             1   1
+        1. Se consideră funcţia f :  2                 , f  x             .
+                                                                            x2 x4
+ 5p a) Arătați că xlim
+                   
+                        x f  x   2 .
+ 5p b) Demonstrați că funcţia f este descrescătoare pe intervalul  2,   .
+ 5p c) Determinați x   1,   pentru care f  x   .
+                                                                 x 1
+        2. Se consideră funcția f :                , f  x           .
+                                                                  ex
+                         2
+                           x 1
+ 5p a) Arătați că                 dx  e2  1 .
+                         0
+                           f  x 
+                        1
+ 5p b) Calculați  e f  x  dx .
+                    3x 2
+
+                        0
+Probă scrisă la matematică M_şt-nat                                                                                      Test 9
+Filiera teoretică, profilul real, specializarea ştiinţe ale naturii
+                                                                Pagina 1 din 2
+                                                   Ministerul Educaţiei și Cercetării
+                                               Centrul Naţional de Evaluare şi Examinare
+                                                                                           a
+                                                                                               f  x           b
+                                                                                                                     f  x
+ 5p c) Se consideră numerele reale pozitive a , b și c . Demonstrați că, dacă 1                       dx , 1              dx
+                                                                                           0
+                                                                                               x 1             0
+                                                                                                                     x 1
+               c
+                   f  x
+        și 1              dx sunt termeni consecutivi ai unei progresii geometrice, atunci a , b și c sunt termeni
+               0
+                 x 1
+        consecutivi ai unei progresii aritmetice.
+
+
+
+
+Probă scrisă la matematică M_şt-nat                                                                                     Test 9
+Filiera teoretică, profilul real, specializarea ştiinţe ale naturii
+                                                                Pagina 2 din 2
+

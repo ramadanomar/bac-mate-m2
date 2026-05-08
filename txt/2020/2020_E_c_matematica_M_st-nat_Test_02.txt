@@ -1,0 +1,61 @@
+                                                      Ministerul Educaţiei și Cercetării
+                                                  Centrul Naţional de Evaluare şi Examinare
+                                             Examenul de bacalaureat naţional 2020
+                                                         Proba E. c)
+                                                    Matematică M_şt-nat
+                                                                                                                  Test 2
+Filiera teoretică, profilul real, specializarea ştiinţe ale naturii
+ Toate subiectele sunt obligatorii. Se acordă 10 puncte din oficiu.
+ Timpul de lucru efectiv este de 3 ore.
+SUBIECTUL I                                                                                              (30 de puncte)
+ 5p 1. Determinați suma primilor trei termeni ai progresiei aritmetice  an n1 , știind că a2  2 .
+
+                                                                                       
+ 5p 2. Determinați numărul real a pentru care punctul A a, a 2 aparține graficului funcției f :                      ,
+         f  x  4x  4 .
+ 5p 3. Rezolvaţi în mulţimea numerelor reale ecuaţia x 2  5 x  7  x  1 .
+ 5p 4. Calculaţi probabilitatea ca, alegând un număr din mulțimea numerelor naturale de două cifre,
+    acesta să fie divizibil cu 10 .
+ 5p 5. Determinaţi numărul real m , pentru care vectorii u  mi  5 j și v  3 i  3 j sunt coliniari.
+ 5p 6. Arătaţi că sin x  cos x   sin x  cos x   2 , pentru orice număr real x .
+                                            2                    2
+
+
+SUBIECTUL al II-lea                                                                                      (30 de puncte)
+                                    4 6           1 0
+    1. Se consideră matricele A            , I2          și M  x   I 2  xA , unde x este număr real.
+                                    2 3           0 1
+ 5p a) Arătați că det A  0 .
+ 5p b) Demonstrați că M  x  M  y   M  x  y  xy  , pentru orice numere reale x și y .
+ 5p c) Determinați perechile de numere naturale  m, n  pentru care M  m  M  n   M  6  .
+    2. Pe mulțimea numerelor reale se definește legea de compoziție asociativă x y  xy  x  y  2 .
+ 5p a) Arătați că x y   x  1 y  1  1 , pentru orice numere reale x și y .
+ 5p b) Determinați numerele reale x pentru care x x  5 .
+ 5p c) Calculați 1n 2n 3n                       2020n , pentru orice număr natural nenul n .
+SUBIECTUL al III-lea                                                                                     (30 de puncte)
+        1. Se consideră funcţia f :  0,                 , f  x   x  e ln x .
+                        xe
+ 5p a) Arătaţi că f '  x   , x   0,   .
+                          x
+ 5p b) Demonstrați că graficul funcției f nu admite în niciun punct o tangentă paralelă cu dreapta de
+    ecuație y  x .
+ 5p c) Demonstraţi că ecuația e x  x e  0 are exact o soluție în  0,   .
+        2. Se consideră funcţia f :                  , f  x   x  x  2 e x .
+                         3
+                             f  x
+ 5p a) Arătați că                    dx  18 .
+                         0    ex
+                        1
+ 5p b) Calculați  f  x  dx .
+                        0
+                                                                           n
+                                                                              x  1 e x      3ln 2
+ 5p c) Determinaţi numărul natural nenul n , știind că                                   dx        .
+                                                                           1
+                                                                                f  x           2
+
+
+Probă scrisă la matematică M_şt-nat                                                                               Test 2
+Filiera teoretică, profilul real, specializarea ştiinţe ale naturii
+                                                                Pagina 1 din 1
+

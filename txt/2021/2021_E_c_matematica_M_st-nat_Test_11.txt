@@ -1,0 +1,63 @@
+                                                            Ministerul Educaţiei
+                                              Centrul Naţional de Politici și Evaluare în Educație
+                                              Examenul național de bacalaureat 2021
+                                                          Proba E. c)
+                                                     Matematică M_şt-nat
+                                                                                                                   Testul 11
+Filiera teoretică, profilul real, specializarea ştiinţe ale naturii
+• Toate subiectele sunt obligatorii. Se acordă zece puncte din oficiu.
+• Timpul de lucru efectiv este de trei ore.
+SUBIECTUL I                                                                                                  (30 de puncte)
+
+ 5p 1. Determinaţi al patrulea termen al progresiei geometrice ( bn )n1 , știind că b2 = 6 și b3 = 3 .
+ 5p 2. Se consideră funcția f :                  →      , f ( x ) = x 2 + 3x − 4 . Determinați numerele reale a , pentru care
+         f ( −a ) + f ( a ) = 0 .
+ 5p 3. Rezolvaţi în mulţimea numerelor reale ecuația 2 x +1 = 16  4− x .
+ 5p 4. Calculaţi probabilitatea ca, alegând un număr din mulțimea numerelor naturale de două cifre,
+    acesta să aibă cifra unităţilor egală cu dublul cifrei zecilor.
+ 5p 5. În reperul cartezian xOy se consideră punctele A ( 2,5) , B ( 4, −3) şi C ( a, a + 3) , unde a este un
+    număr real. Determinați numărul real a pentru care dreapta OC trece prin mijlocul segmentului AB .
+                     2          2    
+ 5p 6. Arătați că sin  x +  − cos  x +  = cos 2 x , pentru orice număr real x .
+                          2           2
+SUBIECTUL al II-lea                                                                                          (30 de puncte)
+                                        1 1                  1 a
+    1. Se consideră matricele A =            şi B ( a, b ) =     , unde a şi b sunt numere reale.
+                                         2 2                 b 1
+ 5p a) Arătați că det ( B (1, 2 ) ) = −1 .
+ 5p b) Arătați că det ( A  B ( a, b ) ) = 0 , pentru orice numere reale a şi b .
+ 5p c) Determinați numerele reale a şi b pentru care A  B ( a, b ) = B ( a, b )  A .
+        2. Pe mulțimea M = 1, + ) se definește legea de compoziție x y = | x − y | +1 .
+ 5p a) Arătați că 3 5 = 3 .
+ 5p b) Calculați a − b , știind că a = ( 2 3) 4 şi b = 2 ( 3 4 ) .
+ 5p c) Arătați că există o infinitate de perechi ( m, n ) de numere naturale nenule pentru care m n = m .
+SUBIECTUL al III-lea                                                                                         (30 de puncte)
+                                                                             x −1
+        1. Se consideră funcția f : (1, + ) →              , f ( x ) = ln        .
+                                                                             x +1
+                                       2
+ 5p a) Arătați că f ' ( x ) =                  , x  (1, + ) .
+                          x −1        2
+
+ 5p b) Calculați lim f ( x ) .
+                        x →+
+ 5p c) Demonstrați că funcția f nu este surjectivă.
+        2. Se consideră funcția f :             →      , f ( x) = x +1 .
+                         1
+ 5p a) Arătați că  2 f ( x ) dx = 3 .
+                         0
+                        1
+ 5p b) Calculați  e f ( x ) dx .
+                    x
+
+                        0
+                                e                  e
+ 5p c) Demonstrați că  f e         ( ) dx   e f ( x )dx .
+                                          x
+
+                                0                  0
+
+Probă scrisă la matematică M_şt-nat                                                                                  Testul 11
+Filiera teoretică, profilul real, specializarea ştiinţe ale naturii
+                                                                Pagina 1 din 1
+

@@ -1,0 +1,74 @@
+                                                   Ministerul Educaţiei și Cercetării
+                                               Centrul Naţional de Evaluare şi Examinare
+                                           Examenul de bacalaureat naţional 2020
+                                                       Proba E. c)
+                                                  Matematică M_şt-nat
+                                                                                                                          Test 6
+Filiera teoretică, profilul real, specializarea ştiinţe ale naturii
+ Toate subiectele sunt obligatorii. Se acordă 10 puncte din oficiu.
+ Timpul de lucru efectiv este de 3 ore.
+SUBIECTUL I                                                                                                    (30 de puncte)
+ 5p 1. Determinaţi suma primilor cinci termeni ai progresiei aritmetice  an n 1 , știind că a1  5 și rația
+    r  2.
+ 5p 2. Determinați mulțimea valorilor reale ale lui a pentru care ecuația x 2  ax  a  1  0 are soluții reale
+    distincte.
+ 5p 3. Rezolvați în mulțimea numerelor reale ecuația 3  3 x 2  x  2  1 .
+ 5p 4. Calculaţi 2C43  3 A42 .
+
+                                                                            
+ 5p 5. Se consideră vectorii u  i  a j și v  2i  a 2  1 j , unde a este număr real. Determinați numărul
+
+    real a pentru care vectorii u și v sunt coliniari.
+ 5p 6. Se consideră triunghiul ascuțitunghic ABC cu AB  8 , BC  8 și aria egală cu 16 . Determinați
+    măsura unghiului B .
+SUBIECTUL al II-lea                                                                                            (30 de puncte)
+
+                                      0 1        1 0
+        1. Se consideră matricele A      , I2      și M  x, y   xI 2  yA , unde x și y sunt numere
+                                      1 0        0 1
+        reale.
+ 5p a) Arătați că det A  1 .
+ 5p b) Demonstrați că M  x, y   M  a, b   M  xa  yb, xb  ya  , pentru orice numere reale a , b , x și y .
+ 5p c) Determinați perechile  x, y  de numere reale, știind că det  M  x, y    4 și suma elementelor
+        matricei M  x, y   M  x, y  este egală cu 8 .
+        2. Pe mulțimea numerelor reale se definesc legile de compoziție x  y  x  y  1 și x y  xy  x  y  2 .
+ 5p a) Arătați că 2 1  3   2 1   2 3 .
+                                                                                 xx
+                                                       1
+ 5p b) Determinați numerele reale x pentru care 3x x                                .
+                                                       9
+ 5p c) Determinați numerele reale x și y pentru care  x  1   2 y  1  2 și  x  y  4  10 .
+SUBIECTUL al III-lea                                                                                           (30 de puncte)
+                                                   5 x  3,       x   ,1
+        1. Se consideră funcţia f :    , f  x  
+                                                                                 .
+                                                    x  x  x  3, x  1,  
+                                                       2       2
+
+ 5p a) Arătaţi că funcția f este continuă pe .
+ 5p b) Arătaţi că, pentru orice număr real a , a  1 , tangenta la graficul funcției f în punctul A  a, f  a  
+    nu este paralelă cu axa Ox .
+ 5p c) Demonstraţi că funcția f este convexă pe 1,   .
+                                                                                                                      x  2x
+        2. Se consideră funcţiile f :  0,               , f  x   x  x  1 și g :  0,       , g  x           .
+                                                                                                                       2x
+ 5p a) Demonstraţi că funcţia f este o primitivă a funcţiei g .
+Probă scrisă la matematică M_şt-nat                                                                                         Test 6
+Filiera teoretică, profilul real, specializarea ştiinţe ale naturii
+                                                                Pagina 1 din 2
+                                                   Ministerul Educaţiei și Cercetării
+                                               Centrul Naţional de Evaluare şi Examinare
+                        4
+ 5p b) Calculaţi  g  x  dx .
+                        1
+                                                                          m
+ 5p     c) Determinaţi numărul real m , m  1 , pentru care  f  x   g  x  dx  20 .
+                                                                           1
+
+
+
+
+Probă scrisă la matematică M_şt-nat                                                         Test 6
+Filiera teoretică, profilul real, specializarea ştiinţe ale naturii
+                                                                Pagina 2 din 2
+

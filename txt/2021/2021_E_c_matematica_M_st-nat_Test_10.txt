@@ -1,0 +1,61 @@
+                                                         Ministerul Educației
+                                           Centrul Național de Politici și Evaluare în Educație
+                                           Examenul național de bacalaureat 2021
+                                                       Proba E. c)
+                                                  Matematică M_şt-nat
+                                                                                                                   Testul 10
+Filiera teoretică, profilul real, specializarea științe ale naturii
+• Toate subiectele sunt obligatorii. Se acordă zece puncte din oficiu.
+• Timpul de lucru efectiv este de trei ore.
+SUBIECTUL I                                                                                                   (30 de puncte)
+                                               1
+ 5p 1. Arătați că, dacă z1 = 1 − 2i și z2 = 1 + i , unde i 2 = −1 , atunci z1 + z2 = z1 z2 .
+                                               2
+ 5p 2. Se consideră funcția f : ℝ → ℝ , f ( x ) = 2 x + m , unde m este număr real. Determinați numărul real
+        m , astfel încât ( f  f )( x ) = 2 f ( x − 1) , pentru orice număr real x .
+ 5p 3. Rezolvați în mulțimea numerelor reale ecuația 5 x +1 ⋅ 2 x = 50 ⋅ 7 x −1 .
+ 5p 4. Determinați numărul funcțiilor f : {0, 2, 4} → {3,5,7,9} cu proprietatea f ( 2 ) ≤ 8 .
+ 5p 5. În reperul cartezian xOy , se consideră punctele A ( −2, 4 ) , B ( 2,0 ) și C astfel încât AC = BC .
+    Determinați ecuația dreptei d , care trece prin punctul C și este perpendiculară pe dreapta AB .
+                        π                         π                   π
+ 5p 6. Determinați x ∈  0,  pentru care sin  2 x +  cos x = cos  2 x +  sin x + 1 .
+                        2                          3                  3
+SUBIECTUL al II-lea                                                                         (30 de puncte)
+                                             4x            0                                     −1 1 
+        1. Se consideră matricele A ( x ) =                     , unde x este număr real și B =       .
+                                            0             9 x                                   0 1
+                                            
+ 5p a) Arătați că det ( A ( x ) ) = 62 x , pentru orice număr real x .
+ 5p b) Determinați numărul real x pentru care A ( x ) ⋅ B = B ⋅ A ( x ) .
+ 5p c) Demonstrați că orice matrice X ∈ M2 ( ℝ ) cu proprietatea că X ⋅ X = A (1) are toate elementele
+    numere întregi.
+    2. Pe mulțimea numerelor reale se definește legea de compoziție x  y = 2 x 2 + xy + 2 y 2 .
+ 5p a) Arătați că 2  1 = 12 .
+ 5p b) Se consideră numerele reale a , b și c astfel încât 2a + 2b + c ≠ 0 . Știind că c  a = c  b ,
+    demonstrați că a = b .
+ 5p c) Determinați numerele reale x pentru care x  ( x + 1) = 5 x3 + 2 .
+SUBIECTUL al III-lea                                                                                          (30 de puncte)
+        1. Se consideră funcția f : ( 0, +∞ ) → ℝ , f ( x ) = x ln x + a ( x + 1) , unde a este număr real.
+ 5p a) Arătați că f ' ( x ) = ln x + 1 + a , x ∈ ( 0, +∞ ) , pentru orice număr real a .
+ 5p b) Pentru a = 1 , determinați intervalele de monotonie a funcției f .
+ 5p c) Demonstrați că, pentru orice număr real a , funcția f este convexă.
+        2. Se consideră funcția f : ℝ → ℝ , f ( x ) = 2 x + e x .
+                            0
+                                  1
+ 5p a) Arătați că ∫ f ( x ) dx = − .
+                  −1
+                                  e
+                        1
+ 5p b) Calculați ∫ x f x dx .
+                        2
+                                ( )
+                        0
+                                                                                              2
+ 5p c) Pentru fiecare număr natural nenul n , se consideră numărul I n = ∫ x n ( f ( x ) − 2 x ) dx . Demonstrați
+                                                                                              0
+        că I n+1 + ( n + 1) I n = 2   n +1 2
+                                         e , pentru orice număr natural nenul n .
+Probă scrisă la matematică M_şt-nat                                                                                  Testul 10
+Filiera teoretică, profilul real, specializarea ştiinţe ale naturii
+                                                                Pagina 1 din 1
+

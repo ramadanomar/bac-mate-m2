@@ -1,0 +1,62 @@
+                                                   Ministerul Educaţiei și Cercetării
+                                               Centrul Naţional de Evaluare şi Examinare
+
+                                           Examenul de bacalaureat naţional 2020
+                                                       Proba E. c)
+                                                       Matematică M_şt-nat
+                                                                                                                  Test 15
+Filiera teoretică, profilul real, specializarea ştiinţe ale naturii
+ Toate subiectele sunt obligatorii. Se acordă 10 puncte din oficiu.
+ Timpul de lucru efectiv este de 3 ore.
+SUBIECTUL I                                                                                              (30 de puncte)
+
+ 5p 1. Arătați că  2  3i 2  i  5i  12  , unde i 2  1 .
+ 5p 2. Se consideră funcția                  f:          ,    f  x   x  a . Determinați numărul real a , astfel încât
+        f     f  x   f  x  1 , pentru orice număr real x .
+ 5p 3. Rezolvaţi în mulţimea numerelor reale ecuaţia 5  2 x 1  3x  12  5x .
+ 5p 4. Determinați numărul funcțiilor f : 1,2,3  1,2,3,4 , care au proprietatea f 1  3 .
+ 5p 5. În reperul cartezian xOy , se consideră rombul ABCD cu A  1,3 și C  2,4  . Determinați panta
+    dreptei BD .
+                                                                                  
+ 5p 6. Determinați x   0,  , astfel încât cos2 x cos  x    sin 2 x sin   x  .
+                         2                                   6                 6     
+SUBIECTUL al II-lea                                                                                      (30 de puncte)
+
+                                            2x           0
+        1. Se consideră matricea A  x                      , unde x este număr real.
+                                           0             3x 
+                                           
+ 5p a) Arătați că det  A  x    6 x , pentru orice număr real x .
+                                                         1 1  1 1
+ 5p b) Determinați numărul real x , știind că A  x             A x  .
+                                                         0 1  0 1
+ 5p c) Demonstrați că, orice matrice X  2   cu proprietatea că X  X  A 1 are două elemente
+    numere iraționale.
+    2. Pe mulţimea numerelor reale se definește legea de compoziție x y  x 2  xy  y 2 .
+ 5p a) Arătați că x x  0 , pentru orice număr real x .
+ 5p b) Se consideră numerele reale a și b cu a  b . Determinați numărul real x pentru care x a  x b .
+ 5p c) Determinați numărul real x cu proprietatea că x  x  1   x3 .
+
+SUBIECTUL al III-lea                                                                                     (30 de puncte)
+        1. Se consideră funcţia f :  1,                 , f  x   2 x   x  1 ln  x  1 .
+ 5p a) Arătaţi că f '  x   1  ln  x  1 , x   1,   .
+ 5p b) Determinați intervalele de monotonie ale funcţiei f .
+ 5p c) Demonstrați că funcţia f este concavă.
+        2. Se consideră funcţia f :                , f  x  x  ex .
+                         1
+                                        3
+ 5p a) Arătaţi că  f  x  dx           e .
+                         0
+                                        2
+                        1
+ 5p b) Calculați  xf  x  dx .
+                        0
+                                                                                                   1
+ 5p c) Pentru fiecare număr natural nenul n , se consideră numărul I n   x n  x  f  x   dx . Demonstrați
+                                                                                                   0
+        că I n  nI n 1  e , pentru orice număr natural n , n  2 .
+
+Probă scrisă la matematică M_şt-nat                                                                                Test 15
+Filiera teoretică, profilul real, specializarea ştiinţe ale naturii
+                                                                Pagina 1 din 1
+

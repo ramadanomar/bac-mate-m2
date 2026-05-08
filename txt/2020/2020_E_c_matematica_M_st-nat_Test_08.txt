@@ -1,0 +1,80 @@
+                                                   Ministerul Educaţiei și Cercetării
+                                               Centrul Naţional de Evaluare şi Examinare
+                                           Examenul de bacalaureat naţional 2020
+                                                       Proba E. c)
+                                                  Matematică M_şt-nat
+                                                                                                                    Test 8
+Filiera teoretică, profilul real, specializarea ştiinţe ale naturii
+ Toate subiectele sunt obligatorii. Se acordă 10 puncte din oficiu.
+ Timpul de lucru efectiv este de 3 ore.
+SUBIECTUL I                                                                                                (30 de puncte)
+                                                   1
+ 5p 1. Arătați că  log2 63  log2 7                   2.
+                                                 log2 3
+ 5p 2. Determinați mulțimea valorilor reale ale lui m pentru care ecuația x 2  mx  m  0 nu are soluții
+    reale.
+                                                              1
+ 5p 3. Rezolvaţi în mulţimea numerelor reale ecuaţia 3x  20  .
+                                                       2
+
+                                                              81
+ 5p 4. Calculaţi probabilitatea ca, alegând un număr n din mulțimea numerelor naturale de o cifră, acesta
+        să verifice inegalitatea n!  n  n  1 .
+ 5p 5. În reperul cartezian xOy se consideră punctele A  4,0  , B  0,4  și O  0,0  . Determinați
+    coordonatele punctului C , știind că AB  OC .
+ 5p 6. Determinați numărul real a , a  1 , știind că a  1 , 2a și 2a  1 sunt lungimile laturilor unui
+    triunghi dreptunghic.
+SUBIECTUL al II-lea                                                                     (30 de puncte)
+                                         1 0 ln a 
+    1. Se consideră matricea A  a    0 a 0  , unde a   0,   .
+                                        0 0 1 
+                                                  
+ 5p a) Arătați că det  A  e    e .
+
+ 5p b) Demonstrați că det A a
+                              2
+                                         det  Aa   Aa  , pentru orice a  0,  .
+ 5p c) Determinați numerele a, b   0,   pentru care A  a   A  b   2 A  a   A  b  .
+    2. Pe   mulțimea     numerelor       reale    se    definește       legea       de        compoziție         asociativă
+    x y  3xy  3 2  x  y   6  2 .
+ 5p a) Arătați că            2 1 2 .
+ 5p b) Demonstrați că x y  3 x  2                  y  2   2 , pentru orice numere reale x și y .
+                4 5                    6          2020
+ 5p c) Calculați                                       .
+                1 2                    3          2017
+SUBIECTUL al III-lea                                                                                       (30 de puncte)
+                                               2  3  4, x   ,1
+                                                                    x     x
+                                               
+    1. Se consideră funcţia f :  , f  x    x 2  x  1                .
+                                                           , x  1,  
+                                                   x2
+ 5p a) Arătaţi că funcția f este continuă pe .
+ 5p b) Demonstrați că funcția f este crescătoare pe  ,1 .
+ 5p c) Demonstraţi că f  x   1 , pentru orice număr real x .
+                                                                              2x  4
+        2. Se consideră funcţia f :  1,                , f  x                 .
+                                                                          x  4x  3
+                                                                              2
+
+                         1
+ 5p a) Arătați că   x  1 x  3 f  x  dx  5 .
+                         0
+
+Probă scrisă la matematică M_şt-nat                                                                                 Test 8
+Filiera teoretică, profilul real, specializarea ştiinţe ale naturii
+                                                                Pagina 1 din 2
+                                                   Ministerul Educaţiei și Cercetării
+                                               Centrul Naţional de Evaluare şi Examinare
+                        2
+ 5p b) Calculați  f  x  dx .
+                        0
+ 5p c) Demonstrați că orice primitivă F :  1,                        a funcției f este concavă.
+
+
+
+
+Probă scrisă la matematică M_şt-nat                                                                     Test 8
+Filiera teoretică, profilul real, specializarea ştiinţe ale naturii
+                                                                Pagina 2 din 2
+

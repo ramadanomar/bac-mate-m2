@@ -1,0 +1,85 @@
+                                                          Ministerul Educației
+                                            Centrul Naţional de Politici și Evaluare în Educație
+
+                                            Examenul naţional de bacalaureat 2021
+                                                        Proba E. c)
+                                                   Matematică M_şt-nat
+                                                                                                                     Testul 12
+Filiera teoretică, profilul real, specializarea ştiinţe ale naturii
+• Toate subiectele sunt obligatorii. Se acordă zece puncte din oficiu.
+• Timpul de lucru efectiv este de trei ore.
+SUBIECTUL I                                                                                                     (30 de puncte)
+
+ 5p 1. Determinați termenul b8 al progresiei geometrice ( bn )n≥1 , știind că b5 = 3 și b6 = 6 .
+ 5p 2. Se consideră funcția f : ℝ → ℝ, f ( x ) = x − x − 3 . Arătați că ( f  f )
+                                                  2
+                                                                                                   ( 3) = 3 .
+ 5p 3. Rezolvaţi în mulţimea numerelor reale ecuația 2lg x = lg ( 5 x + 6 ) .
+ 5p 4. Calculaţi probabilitatea ca, alegând un număr din mulțimea numerelor naturale de trei cifre, acesta să
+    aibă cifra sutelor egală cu cifra unităţilor.
+ 5p 5. În reperul cartezian xOy se consideră punctele A ( 0,3) , B ( −1, −2 ) și C ( a, −2 ) , unde a este număr
+    real nenul, a ≠ −1 . Determinați numărul real a pentru care ortocentrul triunghiului ABC este O .
+ 5p 6. În triunghiul ABC , AB = 6 , AC = 3 6 și B = π . Determinați măsura unghiului C .
+                                                    3
+SUBIECTUL al II-lea                                                                                             (30 de puncte)
+                                            1 a
+        1. Se consideră matricea A ( a ) =        , unde a este număr real.
+                                            −a 1 
+ 5p a) Arătați că det A       ( ( 2 )) = 3 .
+ 5p b) Arătați că matricea A ( a ) este inversabilă, pentru orice număr real a .
+ 5p c) Determinați numărul întreg k pentru care A (1) ⋅ A (1) ⋅ A (1) ⋅ A (1) ⋅ A (1) = kA (1) .
+    2. Pe mulţimea numerelor reale se definește legea de compoziție asociativă și cu element neutru
+    x  y = 3xy − 2 x − 2 y + 2 .
+                                     1 1
+ 5p a) Arătați că numărul              este întreg.
+                                     3 3
+                      2
+ 5p b) Arătați că x  x ≥
+                        , pentru orice număr real x .
+                      3
+ 5p c) Determinați numărul real x pentru care x  x  x = e , unde e este elementul neutru al legii de
+    compoziție „  ”.
+SUBIECTUL al III-lea                                                                                            (30 de puncte)
+
+                                                                  ex
+        1. Se consideră funcția f : ℝ → ℝ , f ( x ) =                     .
+                                                                 x2 + 1
+                                    e x ( x − 1)
+                                                   2
+
+ 5p a) Arătați că f ' ( x ) =                          , x∈ℝ .
+                                     (        )
+                                                  2
+                                         x2 + 1
+ 5p b) Arătaţi că graficul funcției f nu admite asimptotă spre +∞ .
+                          5         5
+ 5p c) Demonstrați că f     < f     .
+                          3         2 
+        2. Se consideră funcția f : [ 0, +∞ ) → ℝ , f ( x ) = x .
+                         4
+ 5p a) Arătați că ∫ f ( x ) dx = 21 .
+                     4
+
+                         1
+Probă scrisă la matematică M_şt-nat                                                                                    Testul 12
+Filiera teoretică, profilul real, specializarea ştiinţe ale naturii
+                                                                Pagina 1 din 2
+                                                         Ministerul Educației
+                                           Centrul Naţional de Politici și Evaluare în Educație
+                        1
+ 5p b) Calculați ∫ f e x dx .( )
+                        0
+                         4
+                      ( ) dx = 2e2 .
+ 5p c) Arătați că ∫ e
+                             f x
+
+                         1
+
+
+
+
+Probă scrisă la matematică M_şt-nat                                                               Testul 12
+Filiera teoretică, profilul real, specializarea ştiinţe ale naturii
+                                                                Pagina 2 din 2
+
